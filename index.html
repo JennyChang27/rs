@@ -91,6 +91,7 @@
         // 根據 groupName 轉跳
         window.location.href = urls[chosen.groupName];
       } catch (err) {
+         console.error("FULL ERROR:", err); 
         if (err === "Full") {
           document.body.innerHTML = "<h2>Thank you for your interest, this study is now full!</h2>";
         } else {
